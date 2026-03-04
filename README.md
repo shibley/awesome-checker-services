@@ -31,6 +31,7 @@ List of links to the various checkers out there on the web for sites, domains, s
 | https://tenon.io/ | Test sites for accessibility issues and offer solutions for problems found. | Free and paid plans |
 | https://www.toptal.com/designers/colorfilter | Checks pages for color accessibility. | Free |
 | https://wave.webaim.org/ | Gives a detailed report about markup and accessibility concerns including ARIA roles. Provides solutions for problems found. | Free |
+| https://ratedwithai.com | AI-powered accessibility scanner that checks WCAG 2.2 and ADA compliance. Provides a free website audit with actionable fix recommendations. | Free |
 
 ## Browser Testing 🌎
 
@@ -168,6 +169,7 @@ List of links to the various checkers out there on the web for sites, domains, s
 | https://ohdear.app/ | 2 sites, 5 euro, uptime,  certificate monitoring, mixed content scanning and more. | Paid only |
 | https://www.statuscake.com/ | 10 monitors, 5 min intervals, branded public reporting free. | Free and paid plans |
 | https://uptimerobot.com/ | 50 monitors, 5 min intervals, 2 months of logs free. | Free and paid plans |
+| https://apistatuscheck.com | Free real-time status monitoring dashboard for 114+ developer APIs including AWS, Stripe, GitHub, and OpenAI. | Free |
 
 
 ## URL Analysis 🌐
